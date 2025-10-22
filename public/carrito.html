@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras | Licorería V&R</title>
+    
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/carrito.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <h1>LICORERÍA V&R</h1>
+            <p>Tu Carrito de Compras</p>
+        </div>
+    </header>
+
+    <div class="container-carrito">
+        
+        <div class="productos-listado">
+            <h2 class="section-title">Detalle de Productos (2)</h2>
+            <div id="carrito-items">
+                
+                <div class="carrito-item" data-producto-id="1">
+                    <div class="item-img-container">
+                        <img src="img/whisky_red.jpg" alt="Johnnie Walker" class="item-imagen">
+                    </div>
+                    <div class="item-details">
+                        <span class="item-name">Johnnie Walker Red Label</span>
+                        <span class="item-price-unit">Precio Unitario: $<span data-price="25.50">25.50</span></span>
+                    </div>
+                    <div class="item-quantity-control">
+                        <input type="number" value="2" min="1" class="item-quantity-input">
+                    </div>
+                    <div class="item-subtotal">
+                        Total: $<span class="item-subtotal-valor">51.00</span>
+                    </div>
+                    <button class="btn-quitar" title="Quitar del carrito">×</button>
+                </div>
+
+                <div class="carrito-item" data-producto-id="2">
+                    <div class="item-img-container">
+                        <img src="img/cerveza_corona.jpg" alt="Cerveza Corona" class="item-imagen">
+                    </div>
+                    <div class="item-details">
+                        <span class="item-name">Cerveza Corona Extra 6pk</span>
+                        <span class="item-price-unit">Precio Unitario: $<span data-price="10.00">10.00</span></span>
+                    </div>
+                    <div class="item-quantity-control">
+                        <input type="number" value="5" min="1" class="item-quantity-input">
+                    </div>
+                    <div class="item-subtotal">
+                        Total: $<span class="item-subtotal-valor">50.00</span>
+                    </div>
+                    <button class="btn-quitar" title="Quitar del carrito">×</button>
+                </div>
+            </div>
+            
+            <p id="mensaje-carrito-vacio" style="display:none; text-align: center; margin-top: 30px; font-style: italic;">El carrito está vacío. ¡Añade licores!</p>
+        </div>
+
+        <div class="resumen-checkout">
+            <h2 class="section-title">Resumen y Pago</h2>
+            
+            <div class="datos-cliente">
+                <h3>Datos de Entrega</h3>
+                <input type="text" id="nombre-cliente" placeholder="Nombre Completo" required>
+                <input type="text" id="direccion-cliente" placeholder="Dirección de Envío" required>
+                <input type="email" id="email-cliente" placeholder="Correo Electrónico" required>
+            </div>
+            
+            <div class="resumen-totales">
+                <div class="resumen-linea">
+                    <span>Subtotal Neto:</span>
+                    <span id="subtotal-neto-valor">$101.00</span>
+                </div>
+                <div class="resumen-linea">
+                    <span>IVA (0% o 12%):</span>
+                    <span id="iva-valor">$0.00</span>
+                </div>
+                <div class="resumen-linea total-final">
+                    <strong>TOTAL A PAGAR:</strong>
+                    <strong id="total-final-valor">$101.00</strong>
+                </div>
+            </div>
+
+            <button class="btn-finalizar-compra" id="btn-comprar" title="Procesar pago y enviar pedido">
+                <i class="fas fa-credit-card"></i> PROCESAR PEDIDO
+            </button>
+        </div>
+    </div>
+    
+    <script src="js/carrito.js"></script>
+</body>
+</html>
